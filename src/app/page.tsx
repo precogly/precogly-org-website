@@ -609,7 +609,7 @@ export default function Home() {
                 <span className="text-white/60 text-sm font-mono">terminal</span>
               </div>
               <pre className="text-white font-mono text-sm md:text-base leading-relaxed overflow-x-auto">
-{`git clone --branch v0.4.0 https://github.com/precogly/precogly.git
+{`git clone --branch v0.5.0 https://github.com/precogly/precogly.git
 cd precogly
 docker compose up --build`}
               </pre>
@@ -848,15 +848,27 @@ docker compose up --build`}
             </FadeIn>
 
             <FadeIn>
+              <div className="flex items-start gap-4 bg-surface p-6 rounded-xl shadow-sm">
+                <div className="w-3 h-3 mt-1.5 bg-green-500 rounded-full shrink-0"></div>
+                <div>
+                  <h3 className="font-semibold text-primary">v0.5 &mdash; TM-BOM Alignment and Library Packs Repository <span className="text-sm font-normal text-muted">(released December 2026)</span></h3>
+                  <ul className="text-muted mt-2 space-y-1 list-disc list-inside">
+                    <li>Align Precogly&apos;s data model with the CycloneDX 2.0 TM-BOM.</li>
+                    <li>Move library packs to a separate repository.</li>
+                  </ul>
+                </div>
+              </div>
+            </FadeIn>
+
+            <FadeIn>
               <div className="flex items-start gap-4 bg-surface p-6 rounded-xl shadow-sm border border-yellow-500/30">
                 <div className="w-3 h-3 mt-1.5 bg-yellow-500 rounded-full animate-pulse shrink-0"></div>
                 <div>
-                  <h3 className="font-semibold text-primary">v0.5 &mdash; Threat Modeling Program Management and TM-BOM Alignment <span className="text-sm font-normal text-muted">(in progress)</span></h3>
+                  <h3 className="font-semibold text-primary">v0.6 &mdash; Threat Modeling Program Management <span className="text-sm font-normal text-muted">(in progress)</span></h3>
                   <ul className="text-muted mt-2 space-y-1 list-disc list-inside">
                     <li>See threat modeling coverage and risk management progress across the organization.</li>
                     <li>Report on risk ownership, treatment status and overdue actions by business unit, team and product.</li>
                     <li>Align with the Threat Modeling Manifesto&apos;s Capabilities, especially Measurement and Program Management.</li>
-                    <li>Align Precogly&apos;s data model with the CycloneDX 2.0 TM-BOM (done on <code className="text-sm">main</code>, not yet released).</li>
                   </ul>
                 </div>
               </div>
@@ -866,7 +878,7 @@ docker compose up --build`}
               <div className="flex items-start gap-4 bg-surface p-6 rounded-xl shadow-sm">
                 <div className="w-3 h-3 mt-1.5 bg-gray-300 rounded-full shrink-0"></div>
                 <div>
-                  <h3 className="font-semibold text-primary">v0.6 &mdash; Risk Management</h3>
+                  <h3 className="font-semibold text-primary">v0.7 &mdash; Risk Management</h3>
                   <ul className="text-muted mt-2 space-y-1 list-disc list-inside">
                     <li>Record risks from vulnerabilities and assessments alongside those from threat modeling.</li>
                     <li>Assign risk owners, record treatment decisions and track residual risk.</li>
@@ -880,7 +892,7 @@ docker compose up --build`}
               <div className="flex items-start gap-4 bg-surface p-6 rounded-xl shadow-sm">
                 <div className="w-3 h-3 mt-1.5 bg-gray-300 rounded-full shrink-0"></div>
                 <div>
-                  <h3 className="font-semibold text-primary">v0.7 &mdash; Security Controls Management</h3>
+                  <h3 className="font-semibold text-primary">v0.8 &mdash; Security Controls Management</h3>
                   <ul className="text-muted mt-2 space-y-1 list-disc list-inside">
                     <li>Show auditors that security controls are in place and working, with verification steps and evidence.</li>
                     <li>Maintain control libraries at product and organization levels.</li>
