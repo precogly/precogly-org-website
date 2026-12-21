@@ -102,6 +102,20 @@ const practitioners: Practitioner[] = [
     ],
   },
   {
+    name: "NVISO",
+    description:
+      "European cybersecurity company helping organizations build secure software. Its secure development services cover OWASP SAMM maturity assessments and threat modeling with Precogly, embedding security throughout the software development lifecycle.",
+    region: "Europe",
+    industries: "All Industries",
+    website: "https://www.nviso.eu/service/secure-development",
+    services: [
+      "Threat Modeling",
+      "OWASP SAMM Assessments",
+      "Secure Development",
+      "Consulting",
+    ],
+  },
+  {
     name: "Vikramaditya Narayan",
     description:
       "Creator of Precogly and OWASP Precogly Project Leader. Providing hands-on training, customization, integration, and consulting services to help organizations adopt and operationalize threat modeling with Precogly.",
